@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+.pytets_cache/
+.env
+study_plan.txt
